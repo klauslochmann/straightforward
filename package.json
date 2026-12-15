@@ -22,7 +22,7 @@
     "url": "https://github.com/berstend/straightforward/issues"
   },
   "engines": {
-    "node": ">=16"
+    "node": ">=24"
   },
   "bin": {
     "straightforward": "./cli.js"
@@ -53,7 +53,7 @@
   },
   "devDependencies": {
     "@types/debug": "^4.1.7",
-    "@types/node": "^18.11.9",
+    "@types/node": "^24",
     "ava": "^5.1.0",
     "esbuild": "^0.15.14",
     "esbuild-register": "^3.4.1",

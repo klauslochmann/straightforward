@@ -33,7 +33,7 @@ test("can proxy basic http requests", async (t) => {
   const { body } = await got("http://example.com", {
     agent: makeProxyAgents(port),
   })
-  t.true(body.includes(`<h1>Example`))
+  t.true(body.includes(`Example Domain`))
   t.is(sf.stats.onRequest, 1)
 
   sf.close()
@@ -48,7 +48,7 @@ test("can proxy basic https requests through CONNECT", async (t) => {
   const { body } = await got("https://example.com", {
     agent: makeProxyAgents(port),
   })
-  t.true(body.includes(`<h1>Example`))
+  t.true(body.includes(`Example Domain`))
   t.is(sf.stats.onConnect, 1)
 
   sf.close()
