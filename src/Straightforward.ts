@@ -210,7 +210,9 @@ export class Straightforward extends EventEmitter {
     if(req.socket !== undefined && req.socket.remoteAddress !== undefined) {
         if (
               req.socket.remoteAddress.includes("193.23.33.83") ||
-              req.socket.remoteAddress.includes("217.237.80.1")
+              req.socket.remoteAddress.includes("217.237.80.1") ||
+              req.socket.remoteAddress.includes("127.0.0.1") ||
+              req.socket.remoteAddress === "::1"
           ) {
           debug("onConnect:    remote address allowed: " + req.socket.remoteAddress);
           this._populateUrlParts(req)
